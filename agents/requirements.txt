@@ -1,0 +1,7 @@
+boto3
+langchain
+langchain-openai
+python-dotenv
+streamlit
+pydantic
+boto3

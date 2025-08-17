@@ -1,0 +1,114 @@
+[
+  {
+    "id": "627616e5-b74a-4687-a2cd-527a88fdef64",
+    "timestamp": 1755427605,
+    "user_input": "please create ec2",
+    "action": "error",
+    "output": "\"Input to ChatPromptTemplate is missing variables {'module, variables'}.  Expected: ['input', 'module, variables'] Received: ['input']\\nNote: if you intended {module, variables} to be part of the string and not a variable, please escape it with double curly braces like: '{{module, variables}}'.\\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT \""
+  },
+  {
+    "id": "be697957-e2e2-429d-ad75-1508e9819a7c",
+    "timestamp": 1755427613,
+    "user_input": "ec2",
+    "action": "error",
+    "output": "\"Input to ChatPromptTemplate is missing variables {'module, variables'}.  Expected: ['input', 'module, variables'] Received: ['input']\\nNote: if you intended {module, variables} to be part of the string and not a variable, please escape it with double curly braces like: '{{module, variables}}'.\\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT \""
+  },
+  {
+    "id": "ca9e02b8-2b59-4f16-8057-4d6fe8497eeb",
+    "timestamp": 1755428079,
+    "user_input": "please create an ec2",
+    "action": "error",
+    "output": "[Errno 2] No such file or directory: 'terraform/modules/ec2'"
+  },
+  {
+    "id": "3a607056-b781-441c-805a-d7ea4fe9f4f0",
+    "timestamp": 1755428085,
+    "user_input": "",
+    "action": "error",
+    "output": "Failed to parse TerraformAction from completion {\"module\": null, \"variables\": null}. Got: 2 validation errors for TerraformAction\nmodule\n  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type\nvariables\n  Input should be a valid dictionary [type=dict_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.11/v/dict_type\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE "
+  },
+  {
+    "id": "e315f892-86de-441f-b9b7-7e96639e7cac",
+    "timestamp": 1755428180,
+    "user_input": "q",
+    "action": "error",
+    "output": "Failed to parse TerraformAction from completion {\"module\": null, \"variables\": null}. Got: 2 validation errors for TerraformAction\nmodule\n  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type\nvariables\n  Input should be a valid dictionary [type=dict_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.11/v/dict_type\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE "
+  },
+  {
+    "id": "c0ed76e1-636c-4800-a3af-dd89c7b04ed6",
+    "timestamp": 1755428247,
+    "user_input": "please create s3",
+    "action": "error",
+    "output": "Command '['terraform', 'apply', '-auto-approve', '-var', 'bucket_name=prince', '-var', 'versioning=false', '-var', 'force_destroy=true', '-var', 'block_public_access=', '-var', 'tags=', '-var', 'region=']' returned non-zero exit status 1."
+  },
+  {
+    "id": "7325c4a0-29a6-412c-9b98-4e31fbdf3585",
+    "timestamp": 1755428405,
+    "user_input": "please create s3",
+    "action": "error",
+    "output": "Command '['terraform', 'apply', '-auto-approve', '-var', 'bucket_name=prince-bucket-demo', '-var', 'versioning=false', '-var', 'force_destroy=false', '-var', 'block_public_access=true', '-var', 'tags=', '-var', 'region=ap-south-1']' returned non-zero exit status 1."
+  },
+  {
+    "id": "193a0520-c114-4691-bdd7-3b98175a1264",
+    "timestamp": 1755428493,
+    "user_input": "Lets create s3",
+    "action": "error",
+    "output": "Command '['terraform', 'apply', '-auto-approve', '-var', 'bucket_name=prince-bucket', '-var', 'versioning=false', '-var', 'force_destroy=true', '-var', 'block_public_access=', '-var', 'tags=', '-var', 'region=ap-south-1']' returned non-zero exit status 1."
+  },
+  {
+    "id": "9757864d-3e42-46aa-bc14-10462bc9ffb6",
+    "timestamp": 1755428642,
+    "user_input": "lets create s3",
+    "action": "error",
+    "output": "Command '['terraform', 'apply', '-auto-approve', '-var', 'bucket_name=my-unique-bucket-name', '-var', 'acl=private', '-var', \"versioning={'enabled': True}\", '-var', \"tags={'Environment': 'Development', 'Project': 'Terraform'}\", '-var', 'force_destroy=', '-var', 'block_public_access=', '-var', 'region=']' returned non-zero exit status 1."
+  },
+  {
+    "id": "98590eb0-c804-4c70-8729-877d1f9c5adc",
+    "timestamp": 1755428674,
+    "user_input": "Lets create s3 bucket in \"ap-south-1\" region",
+    "action": "error",
+    "output": "Invalid json output: {\n  \"module\": \"s3\",\n  \"variables\": {\n    \"region\": \"ap-south-1\",\n    \"bucket_name\": \"your-unique-bucket-name\"  // Replace with a unique bucket name\n  }\n}\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE "
+  },
+  {
+    "id": "f18876ad-b291-443c-bf06-5e6c6c1be104",
+    "timestamp": 1755428794,
+    "user_input": "Lets create s3",
+    "action": "error",
+    "output": "Command '['terraform', 'apply', '-auto-approve', '-var', 'bucket_name=prince-demo-bucket-16101997', '-var', 'versioning=false', '-var', 'force_destroy=false', '-var', 'block_public_access=true', '-var', 'tags=', '-var', 'region=ap-south-1']' returned non-zero exit status 1."
+  },
+  {
+    "id": "37afd382-66b1-445a-9ddd-7cb13c5eb316",
+    "timestamp": 1755429189,
+    "user_input": "Lets create s3",
+    "action": "error",
+    "output": "Command '['terraform', 'init', '-input=false']' returned non-zero exit status 1."
+  },
+  {
+    "id": "a6bdbfbc-f121-4aa5-90ba-b6ceb0c11f3a",
+    "timestamp": 1755429275,
+    "user_input": "lets create s3",
+    "action": "s3",
+    "output": "\nTerraform used the selected providers to generate the following execution\nplan. Resource actions are indicated with the following symbols:\n  \u001b[32m+\u001b[0m create\u001b[0m\n\nTerraform will perform the following actions:\n\n\u001b[1m  # aws_s3_bucket.this\u001b[0m will be created\n\u001b[0m  \u001b[32m+\u001b[0m\u001b[0m resource \"aws_s3_bucket\" \"this\" {\n      \u001b[32m+\u001b[0m\u001b[0m acceleration_status         = (known after apply)\n      \u001b[32m+\u001b[0m\u001b[0m acl                         = (known after apply)\n      \u001b[32m+\u001b[0m\u001b[0m arn                    "
+  },
+  {
+    "id": "fbc286d0-8b49-443a-a8db-505c60f81cb0",
+    "timestamp": 1755429282,
+    "user_input": "yes",
+    "action": "error",
+    "output": "Failed to parse TerraformAction from completion {\"module\": null, \"variables\": null}. Got: 2 validation errors for TerraformAction\nmodule\n  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.11/v/string_type\nvariables\n  Input should be a valid dictionary [type=dict_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.11/v/dict_type\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/OUTPUT_PARSING_FAILURE "
+  },
+  {
+    "id": "abf6060f-f90f-4cbc-b9af-34aaa2576e86",
+    "timestamp": 1755430359,
+    "user_input": "create s3 bucket ",
+    "action": "s3",
+    "output": "\u001b[0m\u001b[1maws_s3_bucket.this: Refreshing state... [id=prince037-bucket-1105]\u001b[0m\n\u001b[0m\u001b[1maws_s3_bucket_public_access_block.this: Refreshing state... [id=prince037-bucket-1105]\u001b[0m\n\u001b[0m\u001b[1maws_s3_bucket_versioning.this: Refreshing state... [id=prince037-bucket-1105]\u001b[0m\n\nTerraform used the selected providers to generate the following execution\nplan. Resource actions are indicated with the following symbols:\n\u001b[31m-\u001b[0m/\u001b[32m+\u001b[0m destroy and then create replacement\u001b[0m\n\nTerraform will perform the fo"
+  },
+  {
+    "id": "eff6eb89-02be-4c2c-87bb-13c770433d79",
+    "timestamp": 1755432377,
+    "user_input": "please create s3 in ap-south-1 with name demo-10454",
+    "action": "error",
+    "output": "Command '['terraform', 'apply', '-auto-approve', '-var', 'region=ap-south-1', '-var', 'bucket_name=demo-10454', '-var', 'versioning=', '-var', 'force_destroy=', '-var', 'block_public_access=', '-var', 'tags=']' returned non-zero exit status 1."
+  }
+]
